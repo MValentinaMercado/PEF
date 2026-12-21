@@ -161,7 +161,7 @@ jobs:
       - name: Análisis con SonarQube Cloud
         # Sin el secret (por ejemplo en PRs desde forks) este paso se omite.
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         with:
           # Falla el pipeline si el Quality Gate no se cumple.
           args: -Dsonar.qualitygate.wait=true
